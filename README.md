@@ -2,8 +2,6 @@
 
 # Hi, I'm Dana 👋
 
-**Aspiring Actuary** · Pricing · Profitability · Model Validation
-
 I trace how actuarial assumptions flow into premiums, reserves, and profit—and verify the results end to end.
 
 🎓 **Chung-Ang University**  
