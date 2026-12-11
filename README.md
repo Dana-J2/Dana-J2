@@ -2,90 +2,87 @@
 
 # Hi, I'm Dana 👋
 
-I explore how actuarial assumptions shape insurance pricing and profitability through data.
+**Aspiring Actuary** · Pricing · Assumption Analysis · Model Validation
 
-🎓 **Chung-Ang University**  
-Advertising & Public Relations · Applied Statistics
+I trace how actuarial assumptions flow into premiums, reserves, and profit,<br/>
+and check that the final numbers hold up.
+
+🎓 Chung-Ang University · Advertising & Public Relations / Applied Statistics<br/>
+📜 Korean Actuary Exam Part I · Part II Actuarial Mathematics · SQLD
+
+[![Email](https://img.shields.io/badge/Email-unwjdeksk%40gmail.com-informational?style=flat&logo=gmail&logoColor=white)](mailto:unwjdeksk@gmail.com)
 
 </div>
 
 ---
 
-## 🔎 About Me
+## 🔎 What I Do
 
-- Interested in insurance pricing, profitability analysis, and model validation
-- Hands-on experience in product revision support and premium and reserve calculations
-- Use Python and Excel to build insurance models and test how changes in assumptions affect results
+- **Rebuild the calculation**: reproduce premiums and reserves from actuarial calculation documents
+- **Align the assumptions**: define what each assumption counts before comparing values, then test sensitivity
+- **Verify the final output**: confirm that a fix removes the error without changing results that should stay the same
 
 ---
 
 ## 🚀 Featured Projects
 
-### 💉 [WE GO FIT](https://github.com/Dana-J2/glp1_pricing_analysis)
+### 💉 [WE GO FIT · GLP-1 Drug-Cost Rider](https://github.com/Dana-J2/glp1_pricing_analysis)
+🏆 Best Project Award, DArt-B 2026 Fall
 
-**GLP-1 Drug-Cost Rider | Best Project Award, DArt-B 2026 Fall**
+- **Role**: Team lead · cohort-transition model and calculation method
+- **Work**: Built a model linking treatment start, stop, and restart to existing benefits; aligned three different start-rate estimates on a common target population
+- **Result**: With the premium fixed at a 10% target margin, a 1.5x increase in treatment starts lowered the profit margin to -20.3%
 
-Led the cohort-transition and pricing model for a GLP-1 drug-cost rider, covering profitability and impacts on existing benefits. A 1.5x increase in treatment starts reduced the modeled profit margin from 10.0% to -20.3%.
+### 🛡️ [Pension Guardian · Pension Advisory AI Agent](https://github.com/Dana-J2/miraeasset-pension-agent)
+Mirae Asset Securities AI Festival 2026
 
-### 🌱 [Manufacturing Carbon Transition Insurance](https://github.com/Dana-J2/manufacturing-carbon-transition-insurance)
+- **Role**: Answer verification · Python rule-based calculations
+- **Work**: Traced why figures flagged as unsupported still reached the final answer and narrowed the list-protection rule
+- **Result**: Two-way tests that check unsupported figures are removed and valid content is preserved
 
-**Carbon-Transition Fire Insurance Model | Best Project Award, DArt-B 2026 Spring**
+### 🌱 [Carbon Transition Fire Insurance](https://github.com/Dana-J2/manufacturing-carbon-transition-insurance)
+🏆 Best Project Award, DArt-B 2026 Spring
 
-Built an Excel pricing and P&L model using financial, emissions, and physical-risk data for 47 Korean manufacturers. Compared how carbon intensity and reduction efforts affected premiums and long-term profitability.
+- **Role**: Excel pricing and P&L model
+- **Work**: Used financial, emissions, and physical-risk data for 47 Korean manufacturers to reflect carbon-reduction effort in premiums
+- **Result**: Compared premiums, expected losses, and long-term profitability across companies
 
-### 🛡️ [Pension Guardian](https://github.com/Dana-J2/miraeasset-pension-agent)
+<details>
+<summary>🍳 Other project</summary>
 
-**Pension Advisory AI Agent | Mirae Asset Securities AI Festival 2026**
+**[Fridge-to-Table Recipe Recommender](https://github.com/Dana-J2/26_2_ToyProject)** · 1st Place, DArt-B Toy Project 2026<br/>
+Content-based recommendation over about 230,000 recipes using TF-IDF, Word2Vec, and cosine similarity.
 
-Contributed to a RAG-based pension advisory Agent using regulatory documents and fund data. Moved deterministic calculations to Python rules and tested both the removal of unsupported figures and the preservation of valid content.
-
-### 🍳 [Fridge-to-Table Recipe Recommender](https://github.com/Dana-J2/26_2_ToyProject)
-
-**Recipe Recommendation Service | 1st Place, DArt-B Toy Project 2026**
-
-Developed a content-based recommendation service using approximately 230,000 recipes. Combined TF-IDF, Word2Vec, and cosine similarity to reflect available ingredients, preferences, cooking time, and additional purchases.
+</details>
 
 ---
 
 ## 💼 Experience
 
-### Shinhan Life · Product Development Chapter
-**Product Revision Assistant | Nov 2025 – Jan 2026**
+**Shinhan Life · Product Development Chapter**<br/>
+Product Revision Assistant · Nov 2025 – Jan 2026
 
-- Reviewed revision values and related documents for 13 base contracts and 66 riders
-- Reproduced gross premiums and policy reserves from actuarial calculation documents
-- Applied a two-variable data table to compare multiple underwriting conditions at once
+- Checked revision values and related documents in a cell covering 13 base contracts and 66 riders
+- Recognized for speed and accuracy, took on confirmation requests, revision comparison tables, and parts of basic document updates
+- Reproduced gross premiums and policy reserves for term and accidental death riders in Excel; results matched company figures
+- Applied a two-variable data table to compare results across gender and simplified-underwriting types at once
 
-### DArt-B · Data Analytics Club
-**External Relations Lead | Mar 2026 – Dec 2026**
+**DArt-B · Data Analytics Club**<br/>
+External Relations Lead · Mar 2026 – Dec 2026
 
-- Planned and operated a joint datathon and a secure data analysis camp
-- Proposed an industry collaboration and coordinated the agreement through an MOU
-- Conducted insurance and data analysis projects
+- Planned and ran a joint datathon (about 50 participants) and a secure-data analysis camp
+- Proposed an industry collaboration and coordinated it through an MOU
 
 ---
 
 ## 🛠️ Skills
 
-**Insurance**  
-Premium and reserve calculation · Profitability and sensitivity analysis · Model validation
+| Area | |
+|---|---|
+| **Insurance** | Premium and reserve calculation · Profitability and sensitivity analysis · Model validation |
+| **Data** | Python · SQL · R |
+| **Tools** | Excel · Git · Jupyter Notebook |
 
-**Data**  
-Python · SQL · R
-
-**Tools**  
-Excel · Git · GitHub · Jupyter Notebook
-
----
-
-## 📜 Certifications
-
-- Korean Actuary Examination: Part I passed
-- Korean Actuary Examination: Actuarial Mathematics subject passed in Part II
-- SQL Developer (SQLD)
-
----
-
-## 📫 Contact
-
-📧 [unwjdeksk@gmail.com](mailto:unwjdeksk@gmail.com)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,r,git,github" />
+</p>
