@@ -2,15 +2,16 @@
 
 # Hi, I'm Dana 👋
 
-**Aspiring Actuary** · Pricing · Assumption Analysis · Model Validation
+**Aspiring Actuary** · Pricing · Profitability · Model Validation
 
-I trace how actuarial assumptions flow into premiums, reserves, and profit,<br/>
-and check that the final numbers hold up.
+I trace how actuarial assumptions flow into premiums, reserves, and profit—and verify the results end to end.
 
-🎓 Chung-Ang University · Advertising & Public Relations / Applied Statistics<br/>
-📜 Korean Actuary Exam Part I · Part II Actuarial Mathematics · SQLD
+🎓 **Chung-Ang University**  
+Advertising & Public Relations / Applied Statistics
 
-[![Email](https://img.shields.io/badge/Email-unwjdeksk%40gmail.com-informational?style=flat&logo=gmail&logoColor=white)](mailto:unwjdeksk@gmail.com)
+📜 **Korean Actuary** Exam Part I · Part II (partial) · SQLD
+
+[![Email](https://img.shields.io/badge/Email-unwjdeksk%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:unwjdeksk@gmail.com)
 
 </div>
 
@@ -18,40 +19,54 @@ and check that the final numbers hold up.
 
 ## 🔎 What I Do
 
-- **Rebuild the calculation**: reproduce premiums and reserves from actuarial calculation documents
-- **Align the assumptions**: define what each assumption counts before comparing values, then test sensitivity
-- **Verify the final output**: confirm that a fix removes the error without changing results that should stay the same
+- **Rebuild calculations**: Reproduce premiums and reserves from actuarial calculation documents
+- **Align assumptions**: Put different estimates on a common definition before comparing values and testing sensitivities
+- **Validate end to end**: Check that a change fixes the target error without altering results that should remain unchanged
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 💉 [WE GO FIT · GLP-1 Drug-Cost Rider](https://github.com/Dana-J2/glp1_pricing_analysis)
-🏆 Best Project Award, DArt-B 2026 Fall
 
-- **Role**: Team lead · cohort-transition model and calculation method
-- **Work**: Built a model linking treatment start, stop, and restart to existing benefits; aligned three different start-rate estimates on a common target population
-- **Result**: With the premium fixed at a 10% target margin, a 1.5x increase in treatment starts lowered the profit margin to -20.3%
+🏆 **Best Project Award, DArt-B Fall 2026**
+
+- **Role**: Team Lead | Cohort Modeling | Pricing Methodology
+- **Work**: Linked treatment initiation, discontinuation, and restart to rider cash flows and existing insurance benefits
+- **Result**: Aligned three start-rate estimates on a common target population; a 1.5× increase in treatment starts lowered the modeled profit margin from 10.0% to -20.3%
+
+<br>
 
 ### 🛡️ [Pension Guardian · Pension Advisory AI Agent](https://github.com/Dana-J2/miraeasset-pension-agent)
-Mirae Asset Securities AI Festival 2026
 
-- **Role**: Answer verification · Python rule-based calculations
-- **Work**: Traced why figures flagged as unsupported still reached the final answer and narrowed the list-protection rule
-- **Result**: Two-way tests that check unsupported figures are removed and valid content is preserved
+**Mirae Asset Securities AI Festival 2026**
+
+- **Role**: Answer Validation | Python Rule Engine
+- **Work**: Identified an exception rule that allowed unsupported figures in numbered lists to remain in final answers
+- **Result**: Added two-way tests to confirm that unsupported figures were removed while valid figures and document structure were preserved
+
+<br>
 
 ### 🌱 [Carbon Transition Fire Insurance](https://github.com/Dana-J2/manufacturing-carbon-transition-insurance)
-🏆 Best Project Award, DArt-B 2026 Spring
 
-- **Role**: Excel pricing and P&L model
-- **Work**: Used financial, emissions, and physical-risk data for 47 Korean manufacturers to reflect carbon-reduction effort in premiums
-- **Result**: Compared premiums, expected losses, and long-term profitability across companies
+🏆 **Best Project Award, DArt-B Spring 2026**
+
+- **Role**: Excel Pricing and P&L Model | Visualization
+- **Work**: Used financial, emissions, and physical-risk data for 47 Korean manufacturers to reflect carbon-reduction efforts in premiums
+- **Result**: Compared premiums, expected losses, and long-term profitability, identifying the trade-off between initial losses and long-term gains
+
+<br>
 
 <details>
-<summary>🍳 Other project</summary>
+<summary><strong>🍳 Other Project</strong></summary>
 
-**[Fridge-to-Table Recipe Recommender](https://github.com/Dana-J2/26_2_ToyProject)** · 1st Place, DArt-B Toy Project 2026<br/>
-Content-based recommendation over about 230,000 recipes using TF-IDF, Word2Vec, and cosine similarity.
+<br>
+
+### [Fridge-to-Table Recipe Recommender](https://github.com/Dana-J2/26_2_ToyProject)
+
+🏆 **1st Place, DArt-B Toy Project 2026**
+
+Content-based recipe and grocery recommendation service built on approximately 230,000 recipes using TF-IDF, Word2Vec, and cosine similarity.
 
 </details>
 
@@ -59,30 +74,45 @@ Content-based recommendation over about 230,000 recipes using TF-IDF, Word2Vec, 
 
 ## 💼 Experience
 
-**Shinhan Life · Product Development Chapter**<br/>
-Product Revision Assistant · Nov 2025 – Jan 2026
+### Shinhan Life · Product Development Chapter
 
-- Checked revision values and related documents in a cell covering 13 base contracts and 66 riders
-- Recognized for speed and accuracy, took on confirmation requests, revision comparison tables, and parts of basic document updates
-- Reproduced gross premiums and policy reserves for term and accidental death riders in Excel; results matched company figures
+**Product Revision Assistant | Nov 2025 – Jan 2026**
+
+- Reviewed revision values and related documents for 13 base contracts and 66 riders
+- Recognized for speed and accuracy, and expanded responsibilities to confirmation request forms, revision comparison tables, and selected product filing documents
+- Reproduced gross premiums and policy reserves for term and accidental disability riders in Excel; results matched company figures
 - Applied a two-variable data table to compare results across gender and simplified-underwriting types at once
 
-**DArt-B · Data Analytics Club**<br/>
-External Relations Lead · Mar 2026 – Dec 2026
+<br>
 
-- Planned and ran a joint datathon (about 50 participants) and a secure-data analysis camp
-- Proposed an industry collaboration and coordinated it through an MOU
+### DArt-B · Data Analytics Club
+
+**External Relations Lead | Mar 2026 – Dec 2026**
+
+- Planned and operated a joint datathon for approximately 50 participants
+- Coordinated a secure data analysis camp with the Korea Data Agency
+- Drafted an industry collaboration proposal and coordinated the partnership through an MOU
 
 ---
 
 ## 🛠️ Skills
 
-| Area | |
+| Area | Skills |
 |---|---|
 | **Insurance** | Premium and reserve calculation · Profitability and sensitivity analysis · Model validation |
-| **Data** | Python · SQL · R |
-| **Tools** | Excel · Git · Jupyter Notebook |
+| **Programming** | Python · SQL · R |
+| **Libraries** | pandas · NumPy · scikit-learn · statsmodels · Matplotlib · Seaborn |
+| **Tools** | Excel · Git · GitHub · Jupyter Notebook · VS Code |
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,r,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,r,mysql,sklearn,git,github,vscode" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" />
+  <img src="https://img.shields.io/badge/Seaborn-5B8FA8?style=flat" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
 </p>
